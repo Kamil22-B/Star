@@ -1,0 +1,121 @@
+body{
+    font-family:Arial,sans-serif;
+    padding:0;
+    margin:0;
+ }   
+div{
+box-sizing:border-box;
+}
+header{
+    background:url(../Img/outerspace.gif) no-repeat top / cover;
+    height: 600px;
+}
+.container{
+    width:930px;
+    margin:0 auto;
+}
+.container p{
+    text-align:justify;
+}
+.logotip{
+    margin-top:5px;
+}
+.title__one{
+    font-size:40px;
+    color: rgb(255, 255, 255);
+    /* text-transform:uppercase; */
+    text-align:center;
+}
+h1{
+    font-size:4em;
+    color:rgb(255, 255, 255);
+    text-transform:uppercase;
+    text-align:center; 
+    text-shadow:1px 1px 2px black, 0 0 2em yellow;
+}
+nav{
+    float:right;
+    margin-top: 50px;
+    }
+.menu{
+    padding:0;
+    margin:0;
+    display:block;
+    font-size:15px;
+}
+.menu li{
+    float:left;
+    display:block;
+    margin-right:41px;
+}
+.menu a{
+    color:rgb(233, 223, 223);
+    text-decoration:none;
+    
+
+}
+.button{
+    background:rgba(109, 6, 243, 0.966);
+    color:rgb(255, 255, 255);
+    border-radius:10px;
+    display:block;
+    width:240px;
+    padding:20px 0;
+    margin:0;
+    text-decoration:none;
+    text-align:center;
+    text-transform:uppercase;
+    font-weight:18px;
+    margin:0 auto;
+}
+.title{
+    padding-top:15px;
+  
+}
+.title h2{
+   font-size:32px;
+   font-weight:bold;
+
+   text-transform:uppercase;
+   margin:0 auto;
+}
+.container h2{
+    text-align: center;
+    font-size: 30px;
+    color: rgb(94, 94, 185);
+}
+.container h3{
+    color: rgb(94, 94, 185);
+    text-align: center;
+    font-size: 20px;
+}
+
+
+.imgleft{
+    float: left; margin:0 30px 20px 0;
+}
+.imgright{
+    float: right; margin:0 10px 20px 30px;
+}
+/*
+.servises_i{
+    width:270px;
+    float:left;
+    text-align:center;
+}
+.servises_i h4{
+    font-size:18px;
+    margin-bottom:5px;
+}
+.servises_i p{
+    color:000;
+    font-size:14px;
+}
+.servises_i:last-child{
+    float:right;
+}
+.servises_i{
+    margin-left:60px;
+}
+
+*/
